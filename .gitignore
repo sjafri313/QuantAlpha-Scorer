@@ -1,0 +1,15 @@
+node_modules/
+__pycache__/
+.DS_Store
+*.log
+venv/
+settings.json
+holdings.json
+live_data.json
+backtest_results.json
+sent_alerts.json
+scheduler_status.json
+trade_session_log.json
+dist/
+build/
+.env
